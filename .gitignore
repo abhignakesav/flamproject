@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.DS_Store
+*.db
+*.db-journal
+data/
+.pids/
+*.pid
+coverage/
+.env
+.vscode/
+.idea/
+
